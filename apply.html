@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apply for a Job - Job Find</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container navbar-wrapper">
+            <a href="index.html" class="brand-logo-link">
+                <img src="images/Logo.png" alt="Job Find Logo" class="brand-logo-img">
+            </a>
+
+            <div class="nav-menu-wrapper" id="navMenu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="job-list.html" class="nav-link">Job List</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                    <li class="nav-item"><a href="apply.html" class="nav-link active">Apply</a></li> 
+                </ul>
+                
+                <div class="auth-buttons-mobile">
+                    <span class="btn-text-link">Register</span>
+                    <button class="btn-primary" onclick="alert('Redirecting to Login...')">Login</button>
+                </div>
+            </div>
+
+            <div class="auth-buttons-desktop">
+                <span class="btn-text-link">Register</span>
+                <button class="btn-primary" onclick="alert('Redirecting to Login...')">Login</button>
+            </div>
+
+            <div class="hamburger-menu-btn" id="hamburgerBtn">
+                <div class="bar-line top-bar"></div>
+                <div class="bar-line mid-bar"></div>
+                <div class="bar-line bot-bar"></div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="apply-hero-section">
+            <div class="apply-hero-bg-wrapper">
+                <img src="images/apply-job-img.png" alt="Apply Hero" class="apply-hero-img">
+                <div class="apply-hero-overlay"></div>
+            </div>
+
+            <div class="container apply-hero-content">
+                <h1 class="apply-hero-title">Apply for a job</h1>
+                <p class="apply-hero-subtitle">Lorem ipsum dolor sit amet consectetur. Tellus et gravida
+                faucibus quam aliquet egestas scelerisque nec gravida faucibus
+                quam aliquet egestas scelerisque nec gravida volutpat maecenas
+                tempor.
+              </p></p>
+            </div>
+        </section>
+
+        <section class="apply-form-section">
+            <div class="container">
+                <div class="form-card-dark fade-in-card">
+                    <form id="applicationForm">
+                        <div class="row-flex">
+                            
+                            <div class="col-half">
+                                <div class="form-group">
+                                    <label class="form-label">Your name</label>
+                                    <input type="text" class="form-input-dark" placeholder="name" required>
+                                </div>
+                            </div>
+
+                            <div class="col-half">
+                                <div class="form-group">
+                                    <label class="form-label">Your Email</label>
+                                    <input type="email" class="form-input-dark" placeholder="example@gmail.com" required>
+                                </div>
+                            </div>
+
+                            <div class="col-half">
+                                <div class="form-group">
+                                    <label class="form-label">Phone Number</label>
+                                    <input type="tel" class="form-input-dark" placeholder="855-123-4567">
+                                </div>
+                            </div>
+
+                            <div class="col-half">
+                                <div class="form-group">
+                                    <label class="form-label">Apply for</label>
+                                    <select class="form-input-dark select-arrow">
+                                        <option>Medical</option>
+                                        <option>Engineering</option>
+                                        <option>Design</option>
+                                        <option>Marketing</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="col-half">
+                                <div class="form-group">
+                                    <label class="form-label">Years of Experience</label>
+                                    <input type="text" class="form-input-dark" placeholder="">
+                                </div>
+                            </div>
+
+                            <div class="col-half">
+                                <div class="form-group">
+                                    <label class="form-label">Can we call you?</label>
+                                    <div class="radio-group-row">
+                                        <label class="radio-label">
+                                            <input type="radio" name="call_pref" value="yes" checked>
+                                            <span class="radio-custom"></span>
+                                            Accept with pleasure
+                                        </label>
+                                        <label class="radio-label">
+                                            <input type="radio" name="call_pref" value="no">
+                                            <span class="radio-custom"></span>
+                                            Decline with Regret
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-half">
+                                <div class="form-group">
+                                    <label class="form-label">Your Preferences</label>
+                                    <input type="text" class="form-input-dark" placeholder="Companies you worked with">
+                                </div>
+                            </div>
+
+                            <div class="col-half">
+                                <div class="form-group">
+                                    <label class="form-label">Period Preferences</label>
+                                    <input type="text" class="form-input-dark" placeholder="Daytime">
+                                </div>
+                            </div>
+
+                            <div class="col-half">
+                                <div class="form-group">
+                                    <label class="form-label">Interested in:</label>
+                                    <select class="form-input-dark select-arrow">
+                                        <option>Full Time job</option>
+                                        <option>Part Time job</option>
+                                        <option>Freelance</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="col-half">
+                                <div class="form-group">
+                                    <label class="form-label">Your Resume</label>
+                                    <div class="file-upload-wrapper">
+                                        <label for="resumeUpload" class="btn-choose-file">Choose File</label>
+                                        <input type="file" id="resumeUpload" class="file-input-hidden">
+                                        <span class="file-name-display" id="fileName">No file chosen</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-full-center">
+                                <button type="submit" class="btn-submit-cyan">Send</button>
+                            </div>
+
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row-flex footer-row">
+                <div class="col-wide footer-brand-col">
+                    <div class="brand-logo-container mb-20">
+                        <a href="index.html" class="brand-logo-link">
+                        <img src="images/Logo.png" alt="Job Find Logo" class="brand-logo-img">
+                        </a>
+                    </div>
+                    <p class="footer-desc-text">Lorem ipsum dolor sit amet consectetur. Tellus et gravida faucibus quam aliquet egestas scelerisque nec gravida faucibus quam aliquet egestas scelerisque nec gravida volutpat maecenas tempor.</p>
+                    <div class="footer-input-wrapper">
+                <input
+                  type="email"
+                  class="footer-mini-input"
+                  id="footerEmail"
+                  placeholder="Your email"
+                />
+                <button class="footer-arrow-btn">
+                  <i class="fas fa-arrow-right"></i>
+                </button>
+              </div>
+                </div>
+
+                <div class="col-narrow">
+                    <div class="footer-column-title">About us</div>
+                    <ul class="footer-link-list">
+                        <li class="footer-list-item"><a href="#" class="footer-hyperlink">Careers</a></li>
+                        <li class="footer-list-item"><a href="#" class="footer-hyperlink">Our mission</a></li>
+                        <li class="footer-list-item"><a href="#" class="footer-hyperlink">How it started</a></li>
+                        <li class="footer-list-item"><a href="#" class="footer-hyperlink">Successes</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-narrow">
+                    <div class="footer-column-title">For Creative</div>
+                    <ul class="footer-link-list">
+                        <li class="footer-list-item"><a href="#" class="footer-hyperlink">Explore positions</a></li>
+                        <li class="footer-list-item"><a href="#" class="footer-hyperlink">About suggestions</a></li>
+                        <li class="footer-list-item"><a href="#" class="footer-hyperlink">How it works?</a></li>
+                        <li class="footer-list-item"><a href="#" class="footer-hyperlink">Getting started</a></li>
+                        <li class="footer-list-item"><a href="#" class="footer-hyperlink">Wgich plan</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-narrow">
+                    <div class="footer-column-title">Resources</div>
+                    <ul class="footer-link-list">
+                        <li class="footer-list-item"><a href="#" class="footer-hyperlink">Our Userbase</a></li>
+                        <li class="footer-list-item"><a href="#" class="footer-hyperlink">Why pick us?</a></li>
+                        <li class="footer-list-item"><a href="#" class="footer-hyperlink">How it works?</a></li>
+                        <li class="footer-list-item"><a href="#" class="footer-hyperlink">Getting Plan</a></li>
+                        <li class="footer-list-item"><a href="#" class="footer-hyperlink">Wgich plan</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-copy-row">
+                <span class="copy-text">copyright 2021 by <a href="index.html" class="copy-link">jobspot.net</a>. All rights reserved.</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
